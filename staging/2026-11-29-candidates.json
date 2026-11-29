@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-29",
+  "coverage_complete": false,
+  "candidates": [
+    {
+      "id": "kaspersky-preinstalled-android-malware-keenadu-triada-nov2026",
+      "title": "Kaspersky documenta aumento de malware preinstalado Keenadu y Triada",
+      "url": "https://www.brazil.kaspersky.com/about/press-releases/kaspersky-warns-of-rising-android-preinstalled-malware-as-monthly-detections-in-2026-increase-more-than-twofold",
+      "published_date": "2026-11-25",
+      "first_seen": "2026-11-29",
+      "category": "Device integrity",
+      "relevance": "Alta",
+      "summary": "Detecciones mensuales aumentaron más de 2,5 veces; Keenadu supera 220.000 dispositivos según telemetría del proveedor. Compromiso de cadena de suministro e inyección en aplicaciones; no demuestra bypass de Play Integrity.",
+      "evidence": "Comunicado Kaspersky 25/11 y https://www.helpnetsecurity.com/2026/11/26/keenadu-malware-android-devices/"
+    },
+    {
+      "id": "grapheneos-2026112700-systemui-internet-permission-bypass",
+      "title": "GrapheneOS corrige bypass de permiso INTERNET mediante SystemUI",
+      "url": "https://grapheneos.org/releases#2026112700",
+      "published_date": "2026-11-27",
+      "first_seen": "2026-11-29",
+      "category": "Plataforma",
+      "relevance": "Media",
+      "summary": "Release alpha elimina permiso INTERNET innecesario de SystemUI para evitar bypass mediante URI de sonidos de notificación; también corrige broadcasts OTP en usuarios secundarios.",
+      "evidence": "Changelog oficial 2026112700"
+    }
+  ],
+  "coverage": {
+    "Android Authority": "portada y búsqueda",
+    "Android Developers Blog": "portada migrada y búsqueda en developer.android.com",
+    "Hackaday": "portada y búsqueda",
+    "GrapheneOS": "changelog",
+    "Xataka Android": "portada y búsqueda",
+    "Greenbot": "400 Timeout fetching; búsqueda alternativa",
+    "OWASP": "listado dinámico no visible; búsqueda alternativa",
+    "The Hacker News": "portada y búsqueda"
+  },
+  "limitations": [
+    "Deduplicación temática de 60 días incompleta; índice de 337 registros leído.",
+    "BADBOX 3.0 y AROMA Next pendientes de fuente primaria."
+  ]
+}
