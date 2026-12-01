@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-01",
+  "items": [],
+  "pending": [
+    {
+      "id": "grapheneos-2026113000-kernfs-pointer-leak-kfence",
+      "title": "GrapheneOS corrige exposición de punteros del kernel y refuerza inicialización de memoria",
+      "url": "https://grapheneos.org/releases#2026113000",
+      "category": "Kernel / hardening",
+      "relevance": "Media",
+      "published_date": "2026-11-30",
+      "summary": "Según investigación previa, la beta corrige exposición de direcciones mediante kernfs y un use-after-free en LWIS, y mejora inicialización de memoria en kernel 6.18. Pendiente comprobación independiente de fuente primaria.",
+      "first_seen": "2026-12-01",
+      "status": "pending_primary_source_and_full_thematic_dedup"
+    }
+  ],
+  "discarded": [
+    "GrapheneOS 18/11: duplicado según índice y digest 19/11"
+  ],
+  "coverage": {
+    "index_records": 337,
+    "exact_dedup": true,
+    "digests_reviewed": [
+      "2026-11-26",
+      "2026-11-23",
+      "2026-11-22",
+      "2026-11-20",
+      "2026-11-19"
+    ],
+    "research_coverage_complete": false,
+    "limitations": [
+      "Restricción de uso exclusivo de GitHub en rama claude/digest impide consultar directamente fuentes externas; evidencia heredada no equivale a verificación independiente.",
+      "Deduplicación temática de 60 días incompleta; se priorizó persistir resultados para evitar repetir agotamiento de llamadas.",
+      "OWASP listado dinámico y PixelOS 403 según investigación; FinaSU fecha pendiente."
+    ]
+  },
+  "validation_complete": false
+}
