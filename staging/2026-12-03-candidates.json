@@ -1,7 +1,30 @@
 {
   "date": "2026-12-03",
   "coverage_complete": false,
-  "candidates": [],
-  "coverage": {},
+  "candidates": [
+    {
+      "id": "android-dec2026-block-developer-options-during-calls",
+      "title": "Android bloquea Developer Options durante llamadas",
+      "url": "https://blog.google/security/new-android-security-features-dec-2026/",
+      "category": "ADB / Plataforma",
+      "relevancia": "Alta",
+      "resumen": "Google anuncia bloqueo de Developer Options durante llamadas y autenticación configurable para Quick Settings en pantalla bloqueada. Reduce oportunidades de ingeniería social; no demuestra bloqueo de ADB ya autorizado.",
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-03",
+      "evidence": "Anuncio oficial Google del 1 de diciembre",
+      "status": "pending_validation"
+    }
+  ],
+  "coverage": {
+    "Android Authority": "directa OK",
+    "Android Developers Blog": "directa OK",
+    "Hackaday": "directa; último artículo octubre",
+    "GrapheneOS": "directa; última release 30 noviembre",
+    "Xataka Android": "directa; listado antiguo",
+    "Greenbot": "directa; listado antiguo",
+    "OWASP": "Loading news content…",
+    "The Hacker News": "directa OK",
+    "Google Security Blog": "búsqueda; anuncio 1 diciembre"
+  },
   "progress": "partial"
 }
