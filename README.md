@@ -11,6 +11,7 @@ Suscribite al feed para recibir las novedades del día:
 > El feed RSS histórico ya no se actualiza en cada corrida diaria. El historial completo está en la carpeta [`digests/`](digests/).
 
 ## Historial de digests (últimos 30)
+- [2027-01-02](digests/2027-01-02.md)
 - [2027-01-01](digests/2027-01-01.md)
 - [2026-12-31](digests/2026-12-31.md)
 - [2026-12-30](digests/2026-12-30.md)
